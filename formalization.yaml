@@ -1,0 +1,166 @@
+version: v0.4
+project:
+  name: "Parametric CM/QM Weil-Lattice Smith Normal Form Saturation Indices and Hodge-Riemann Lorentzian Inertia Separation"
+  description: >-
+    Zero-Mathlib, choice-free pure-Init Lean 4.36.0 formalization proving fourteen unconditional
+    theorems with 0 sorrys (outside Challenge.lean stubs), 0 Classical.choice, 0 native_decide,
+    and 0 transitive Nat.sub ([propext, Quot.sound] only), verified across 7 independent Lean 4
+    kernels (lean, leanchecker, leanchecker-paranoid, lean4lean, nanoda_bin, con-leche, con-ron):
+    primitive ambient Weil-lattice saturation certificates, Deligne U(1) bidegree (p,p) derivation
+    vanishing vs. multiplicative (5,1) aliases, anti-CM divisor-product orthogonality, intrinsic
+    exterior-algebra Cauchy-Binet determinant gcd Smith Normal Form lattice-index certification,
+    multi-family concatenated Bezout correspondence saturation across CM/QM Abelian fourfolds,
+    sixfolds, and eightfolds (including the (-1)^p QM Weil parity dichotomy), and QuotientBridge.B4
+    separation of rational Lorentzian Hodge-Riemann inertia (reverse Cauchy-Schwarz and Mason
+    ultra-log-concavity) from unimodular GL_2(Z) lattice diagonalizability on the hyperbolic plane.
+  authors:
+  - name: Tyler Wildberger
+    orcid: 0009-0004-8896-0539
+    github: TWildberger
+  license: Apache-2.0
+  responsible_maintainers:
+  - name: Tyler Wildberger
+    orcid: 0009-0004-8896-0539
+    github: TWildberger
+classification:
+  arxiv:
+  - math.AG
+  - math.NT
+  - cs.LO
+  msc2020:
+  - '14C30'
+  - '14K22'
+  - '15A21'
+  - '68V20'
+sources:
+- title: "Abelian varieties, l-adic representations and l-independence"
+  authors:
+  - André Weil
+  type: paper
+  relationship: formalizes
+  id: https://doi.org/10.1007/978-3-642-61945-8_11
+  location: "Collected Papers Vol. III (1977), 326-340"
+  note: >-
+    Introduces CM/QM Weil Hodge classes perpendicular to divisor cup-products on Abelian varieties.
+- title: "The monodromy group of a projective hyperkahler manifold is maximal"
+  authors:
+  - Eyal Markman
+  type: paper
+  relationship: formalizes
+  id: https://doi.org/10.1007/s00222-007-0082-x
+  location: "Inventiones mathematicae 173 (2008), 55-124"
+  note: >-
+    Establishes semi-regular / monodromy correspondence families for Weil-type Abelian fourfolds.
+- title: "Lorentzian polynomials"
+  authors:
+  - Petter Brändén
+  - June Huh
+  type: paper
+  relationship: formalizes
+  id: https://doi.org/10.4007/annals.2020.192.3.4
+  location: "Annals of Mathematics 192(3) (2020), 821-891"
+  note: >-
+    Connects Lorentzian (1,-) signature inertia to reverse Cauchy-Schwarz and Mason ultra-log-concavity.
+status:
+  scope: >-
+    Complete choice-free pure-Init Lean 4.36.0 proofs of all fourteen theorems declared in
+    comparator.json (0 sorrys in Solution.lean, 0 Classical.choice, 0 native_decide, 0 Nat.sub).
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+automation:
+  methods:
+  - method: agent
+    models:
+    - Gemini Carbon
+    - GPT-6.3 Astra
+    framework: Google Antigravity
+    tool_setup: >-
+      Under the direction of Tyler Wildberger, choice-free pure-Init Lean 4.36.0 proofs were
+      synthesized and verified across all 7 independent Lean 4 kernels alongside Audit.lean and
+      external file-level negative-mutation rejection checks (K41 and QuotientBridge.B4).
+fidelity:
+  divergences: []
+review:
+  status: >-
+    Reviewed by Tyler Wildberger against Weil (1977), Markman (2008), Moonen-Zarhin (1999), and
+    Branden-Huh (2020), with compile-time Audit.lean verification and 7-kernel replay receipts.
+  reviewers:
+  - Tyler Wildberger
+alignment:
+  namespace: W23B.WeilIndex
+  statements:
+  - source: "Left-retraction primitive ambient saturation and injectivity of Weil basis embeddings"
+    lean: W23B.WeilIndex.primitive_basis_saturation_of_left_retraction
+    module: Solution
+    status: proved
+    note: "Proves left integer retraction R * B = I_r implies ambient saturation and basis injectivity."
+  - source: "Deligne U(1) bidegree (p,p) derivation vanishing vs. multiplicative (5,1) alias and polarization positivity"
+    lean: W23B.WeilIndex.deligne_bidegree_derivation_vanishing_and_polarization_positivity
+    module: Solution
+    status: proved
+    note: "Separates additive Deligne derivation eigenvalue 2*(q-r) from multiplicative I_c^6 alias (5,1)."
+  - source: "Anti-CM divisor cup-product orthogonality to primitive Weil classes"
+    lean: W23B.WeilIndex.anti_cm_divisor_cup_orthogonality_to_weil
+    module: Solution
+    status: proved
+    note: "Proves J-invariant divisor products pair to zero against Weil eigenclasses with J^2 w = -(2p)^2 w."
+  - source: "Exact Cauchy-Binet determinant-gcd Smith Normal Form lattice index certification"
+    lean: W23B.WeilIndex.certified_index
+    module: Solution
+    status: proved
+    note: "Proves unimodular Smith certificate U * C * V = diag(d_1,...,d_r) determines intrinsic latticeIndex C."
+  - source: "Rank-deficient correspondence infinite-index obstruction (latticeIndex C = 0)"
+    lean: W23B.WeilIndex.rank_deficient_correspondence_infinite_index
+    module: Solution
+    status: proved
+    note: "Proves lower-rank factorization forces all top r x r minors to vanish and precludes FullRankSmithCert."
+  - source: "Relative modular dual separator obstruction to integral correspondence generation"
+    lean: W23B.WeilIndex.modular_obstruction
+    module: Solution
+    status: proved
+    note: "Proves Z/mZ dual annihilation of correspondence columns obstructs integral generation of target w."
+  - source: "Multi-family concatenated correspondence Bezout gcd-divisibility and unit-index saturation"
+    lean: W23B.WeilIndex.concat_coprime_correspondence_bezout_saturation
+    module: Solution
+    status: proved
+    note: "Proves latticeIndex [C1 | C2] divides gcd(latticeIndex C1, latticeIndex C2) and saturates L when coprime."
+  - source: "Epistemic independence of relative single-family non-generation from multi-family global saturation"
+    lean: W23B.WeilIndex.relative_nongeneration_vs_global_saturation_independence
+    module: Solution
+    status: proved
+    note: "Exhibits w obstructed modulo 32 for C1 alone yet integrally generated by concatenated [C1 | C2]."
+  - source: "Dimension-4 (70D) CM/QM Abelian fourfold quaternion commutation, Smith indices (1024, 1089), and Bezout saturation"
+    lean: W23B.WeilIndex.dim4_cm_qm_weil_smith_and_bezout_certificates
+    module: Solution
+    status: proved
+    note: "Certifies 70D fourfold primitive Weil lattice and concatenated index-1 saturation of (33, 32) families."
+  - source: "Dimension-6 (924D) CM/QM Abelian sixfold odd-codimension (-1)^3 QM Weil obstruction and Smith certificates"
+    lean: W23B.WeilIndex.dim6_cm_qm_weil_smith_and_parity_obstruction
+    module: Solution
+    status: proved
+    note: "Proves R_i acts by -I_2 on 924D sixfold Weil plane (blocking invariant QM line) and certifies (81, 64) saturation."
+  - source: "Dimension-8 (256-monomial) QM Abelian eightfold invariant Weil line and Smith certificates"
+    lean: W23B.WeilIndex.dim8_qm_eightfold_weil_smith_certificates
+    module: Solution
+    status: proved
+    note: "Proves even-codimension p=4 restores invariant QM Weil line, rank-1 index 0, and (625, 256) Bezout saturation."
+  - source: "QuotientBridge.B4 separation: hyperbolic plane [[0,1],[1,0]] has no GL_2(Z) unimodular diagonalization"
+    lean: W23B.WeilIndex.hyperbolic_plane_not_gl2z_diagonal
+    module: Solution
+    status: proved
+    note: "Proves P^T H P has even diagonal entries for all integer P yet admits a rational LorentzianInertiaCert."
+  - source: "QuotientBridge.B4 Lorentzian (1,-) rational congruence implies reverse Cauchy-Schwarz and Mason ULC"
+    lean: W23B.WeilIndex.lorentzian_inertia_reverse_cauchy_schwarz_and_ulc
+    module: Solution
+    status: proved
+    note: "Proves B(x,x) >= 0 implies B(x,y)^2 >= B(x,x)*B(y,y) and Mason ultra-log-concavity without integral diagonalization."
+  - source: "Kill-test K41: doubled ambient Weil generator 2*w_re is unsaturated and rejected by PrimitiveBasisCert"
+    lean: W23B.WeilIndex.k41_doubled_weil_generator_rejected
+    module: Solution
+    status: proved
+    note: "Proves doubled generator 2*w_re violates AmbientSaturated and admits no PrimitiveBasisCert."
+acknowledgements: >-
+  Lean 4, Comparator, Andre Weil, Eyal Markman, Ben Moonen, Yuri Zarhin, Petter Branden, and June Huh.

@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "W23B.WeilIndex.primitive_basis_saturation_of_left_retraction",
+    "W23B.WeilIndex.deligne_bidegree_derivation_vanishing_and_polarization_positivity",
+    "W23B.WeilIndex.anti_cm_divisor_cup_orthogonality_to_weil",
+    "W23B.WeilIndex.certified_index",
+    "W23B.WeilIndex.rank_deficient_correspondence_infinite_index",
+    "W23B.WeilIndex.modular_obstruction",
+    "W23B.WeilIndex.concat_coprime_correspondence_bezout_saturation",
+    "W23B.WeilIndex.relative_nongeneration_vs_global_saturation_independence",
+    "W23B.WeilIndex.dim4_cm_qm_weil_smith_and_bezout_certificates",
+    "W23B.WeilIndex.dim6_cm_qm_weil_smith_and_parity_obstruction",
+    "W23B.WeilIndex.dim8_qm_eightfold_weil_smith_certificates",
+    "W23B.WeilIndex.hyperbolic_plane_not_gl2z_diagonal",
+    "W23B.WeilIndex.lorentzian_inertia_reverse_cauchy_schwarz_and_ulc",
+    "W23B.WeilIndex.k41_doubled_weil_generator_rejected"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

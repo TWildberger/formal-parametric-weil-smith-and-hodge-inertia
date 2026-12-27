@@ -1,0 +1,13 @@
+name = "w23b_formal_parametric_weil_smith_index"
+version = "0.1.0"
+packages = []
+defaultTargets = ["Challenge", "Solution", "Audit"]
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Audit"
